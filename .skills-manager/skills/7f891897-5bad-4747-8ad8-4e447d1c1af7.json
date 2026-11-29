@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f891897-5bad-4747-8ad8-4e447d1c1af7",
+  "path": "design-mobile-apps",
+  "path_key": "design-mobile-apps",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "designed-by-ai/skills/design-mobile-apps",
+    "subpath": "skills\\design-mobile-apps",
+    "branch": null
+  }
+}

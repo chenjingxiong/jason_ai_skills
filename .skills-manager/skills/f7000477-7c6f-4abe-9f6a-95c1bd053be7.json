@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7000477-7c6f-4abe-9f6a-95c1bd053be7",
+  "path": "api-and-interface-design",
+  "path_key": "api-and-interface-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "addyosmani/agent-skills/api-and-interface-design",
+    "subpath": "skills\\api-and-interface-design",
+    "branch": null
+  }
+}
